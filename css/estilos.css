@@ -1,0 +1,38 @@
+:root{
+    --blanco: #fff;
+    --negro: #000000;
+    --primario: #ffc107;
+    --secundario: #0097A7;
+    --gris: #757575;
+    --grisClaro: #DFE9F3;
+    --rojo: #e91a1a;
+    --azul: rgb(12,119,206);
+    --azuloscuro: #333;
+} 
+
+#reloj{
+font-family: sans-serif;
+text-shadow: 0px 0px 0px 10px #333;
+font-size: 6rem;
+color: var(--blanco);
+
+}
+
+.reloj-contenedor{
+    background-color: var(--azul);
+    padding: 2.5rem;
+    max-width: 50%;
+    text-align: center;
+    border-radius: 5px;
+    margin: 0 auto;
+    margin-top: 10%;
+}
+
+#fecha{
+    letter-spacing: 1rem; /*separar texto de letras*/
+    font-size: 1.5rem;
+}
+
+.animar{
+    border: 5px solid var(--negro);
+}
